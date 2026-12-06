@@ -1,0 +1,312 @@
+{
+ "frames": {
+  "paper": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 488,
+    "h": 334
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 488,
+    "h": 334
+   },
+   "sourceSize": {
+    "w": 488,
+    "h": 334
+   }
+  },
+  "eave": {
+   "frame": {
+    "x": 490,
+    "y": 0,
+    "w": 300,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 300,
+    "h": 208
+   }
+  },
+  "scroll_rod": {
+   "frame": {
+    "x": 792,
+    "y": 0,
+    "w": 25,
+    "h": 140
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 25,
+    "h": 140
+   },
+   "sourceSize": {
+    "w": 25,
+    "h": 140
+   }
+  },
+  "btn_square": {
+   "frame": {
+    "x": 819,
+    "y": 0,
+    "w": 140,
+    "h": 136
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 136
+   },
+   "sourceSize": {
+    "w": 140,
+    "h": 136
+   }
+  },
+  "icon_role": {
+   "frame": {
+    "x": 961,
+    "y": 0,
+    "w": 87,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 87,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 87,
+    "h": 128
+   }
+  },
+  "icon_bag": {
+   "frame": {
+    "x": 1050,
+    "y": 0,
+    "w": 109,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 128
+   }
+  },
+  "icon_anqi": {
+   "frame": {
+    "x": 1161,
+    "y": 0,
+    "w": 70,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 70,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 70,
+    "h": 128
+   }
+  },
+  "icon_formation": {
+   "frame": {
+    "x": 1233,
+    "y": 0,
+    "w": 127,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 127,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 127,
+    "h": 128
+   }
+  },
+  "icon_skill": {
+   "frame": {
+    "x": 1362,
+    "y": 0,
+    "w": 96,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 128
+   }
+  },
+  "icon_journal": {
+   "frame": {
+    "x": 1460,
+    "y": 0,
+    "w": 91,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 91,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 91,
+    "h": 128
+   }
+  },
+  "icon_map": {
+   "frame": {
+    "x": 1553,
+    "y": 0,
+    "w": 117,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 128
+   }
+  },
+  "seal_zhan": {
+   "frame": {
+    "x": 1672,
+    "y": 0,
+    "w": 77,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 77,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 77,
+    "h": 80
+   }
+  },
+  "marker_disc": {
+   "frame": {
+    "x": 1751,
+    "y": 0,
+    "w": 79,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 80
+   }
+  },
+  "btn_long": {
+   "frame": {
+    "x": 0,
+    "y": 336,
+    "w": 300,
+    "h": 73
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 73
+   },
+   "sourceSize": {
+    "w": 300,
+    "h": 73
+   }
+  },
+  "wood_bar": {
+   "frame": {
+    "x": 302,
+    "y": 336,
+    "w": 564,
+    "h": 67
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 564,
+    "h": 67
+   },
+   "sourceSize": {
+    "w": 564,
+    "h": 67
+   }
+  }
+ },
+ "meta": {
+  "image": "ui.png",
+  "size": {
+   "w": 2048,
+   "h": 512
+  },
+  "scale": 1
+ }
+}

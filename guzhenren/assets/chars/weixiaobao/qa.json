@@ -1,0 +1,41 @@
+{
+ "id": "weixiaobao",
+ "checks": [
+  {
+   "view": "front",
+   "greenResidual": 0.0
+  },
+  {
+   "view": "side",
+   "greenResidual": 0.0
+  },
+  {
+   "view": "back",
+   "greenResidual": 0.0
+  },
+  {
+   "view": "fq",
+   "greenResidual": 0.0
+  },
+  {
+   "view": "bq",
+   "greenResidual": 0.0
+  },
+  {
+   "lod": "hi",
+   "atlas": [
+    2048,
+    512
+   ],
+   "bytes": 654085
+  },
+  {
+   "lod": "lo",
+   "atlas": [
+    1024,
+    64
+   ],
+   "bytes": 37140
+  }
+ ]
+}
